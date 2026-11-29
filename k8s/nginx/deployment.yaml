@@ -29,4 +29,3 @@ spec:
     - port: 80
     targetPort: 80
   type: LoadBalancer
-## Type: ClusterIp NodePort ou LoadBalancer, selector-> Qual pod vai entrar no service, Ports -> targetPort, port e nodePort
